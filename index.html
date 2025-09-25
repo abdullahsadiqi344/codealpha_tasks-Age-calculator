@@ -1,0 +1,109 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Age Calculator – Calculate Exact Age in Years, Months & Days</title>
+  <meta name="description" content="Free Age Calculator: Instantly find your exact age in years, months, and days from date of birth to today's date (or any date). Fast, accurate, mobile-friendly.">
+  <link rel="canonical" href="https://yourdomain.com/age-calculator" />
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Your Brand">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD schema, SEO meta tags can remain inline -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebApplication",
+    "name":"Age Calculator",
+    "applicationCategory":"UtilitiesApplication",
+    "operatingSystem":"Web",
+    "url":"https://yourdomain.com/age-calculator",
+    "description":"Calculate age precisely in years, months and days.",
+    "inLanguage":"en",
+    "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+  }
+  </script>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="muted">
+      <a href="#calculator">Age Calculator</a> •
+      <a href="#how-it-works">How it works</a> •
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="calculator">
+      <h1>Online Age Calculator – Calculate Your Exact Age</h1>
+      <p class="sub">Enter your date of birth to get your precise age in <strong>years</strong>, <strong>months</strong>, and <strong>days</strong>.</p>
+
+      <div class="grid">
+        <!-- Calculator -->
+        <div class="card">
+          <div class="row">
+            <div>
+              <label for="dob">Date of Birth</label>
+              <input type="date" id="dob" required>
+            </div>
+            <div>
+              <label for="asof">As of Date <span class="muted">(optional)</span></label>
+              <input type="date" id="asof">
+            </div>
+          </div>
+
+          <div class="btns">
+            <button id="calcBtn">Calculate Age</button>
+            <button id="todayBtn" class="secondary">Use Today</button>
+            <button id="clearBtn" class="secondary">Clear</button>
+          </div>
+
+          <div id="error" class="result-area"></div>
+
+          <div class="kpi">
+            <div class="tile"><div class="label">Age (Y/M/D)</div><div class="value" id="ymd">—</div></div>
+            <div class="tile"><div class="label">Total Days Lived</div><div class="value" id="totalDays">—</div></div>
+            <div class="tile"><div class="label">Next Birthday</div><div class="value" id="nextBday">—</div></div>
+            <div class="tile"><div class="label">Days Until Next Bday</div><div class="value" id="daysToBday">—</div></div>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="card">
+          <h2>Why use this Age Calculator?</h2>
+          <ul>
+            <li>Get <strong>exact age</strong> in years, months, and days</li>
+            <li>Works with leap years</li>
+            <li>See <strong>days lived</strong> & next birthday</li>
+            <li>Fast & mobile-friendly</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>FAQ</h2>
+      <details><summary>Does it handle leap years?</summary><p>Yes, it accounts for leap years.</p></details>
+      <details><summary>Can I calculate age on a specific date?</summary><p>Yes, set the “As of date”.</p></details>
+      <details><summary>Is my data stored?</summary><p>No, all calculations are local.</p></details>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> ABDULLAH SADIQI</p>
+    </footer>
+  </main>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+<span style="display:inline-block; width:120px; height:40px; background:lightcoral;">
+  Inline-Block Box 1
+</span>
+
+<span style="display:inline-block; width:120px; height:40px; background:lightseagreen;">
+  Inline-Block Box 2
+</span>
